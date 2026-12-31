@@ -183,7 +183,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*7 Days to Die · Updated 2026-12-30 · Shared under the MIT License*
+*7 Days to Die · Updated 2026-12-31 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-30*
+*Last updated: 2026-12-31*
