@@ -183,4 +183,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*7 Days to Die · Updated 2026-12-31 · Shared under the MIT License*
+*7 Days to Die · Updated 2027-01-01 · Shared under the MIT License*
